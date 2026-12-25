@@ -1,0 +1,24 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: aureon-postgres
+    environment:
+      POSTGRES_DB: aureon
+      POSTGRES_USER: aureon
+      POSTGRES_PASSWORD: aureon_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - aureon-postgres-data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+  rabbitmq:
+    image: rabbitmq:4-management
+    container_name: aureon-rabbitmq
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    restart: unless-stopped
+
+volumes:
+  aureon-postgres-data:
