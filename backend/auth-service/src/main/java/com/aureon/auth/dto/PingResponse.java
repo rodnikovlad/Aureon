@@ -1,3 +1,5 @@
 package com.aureon.auth.dto;
 
-public record PingResponse(String serviceName, String status) {}
+import java.time.Instant;
+
+public record PingResponse(String serviceName, String status, Instant currentTime) {}
