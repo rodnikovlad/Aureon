@@ -1,8 +1,8 @@
 package com.aureon.auth.controller;
 
-import com.aureon.auth.dto.PingResponse;
-import com.aureon.auth.dto.RegistrationRequest;
-import com.aureon.auth.dto.RegistrationResponse;
+import com.aureon.auth.dto.response.PingResponse;
+import com.aureon.auth.dto.request.RegistrationRequest;
+import com.aureon.auth.dto.response.RegistrationResponse;
 import com.aureon.auth.service.PingService;
 import com.aureon.auth.service.RegistrationService;
 import jakarta.validation.Valid;

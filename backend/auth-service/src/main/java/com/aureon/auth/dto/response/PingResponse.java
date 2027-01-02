@@ -1,4 +1,4 @@
-package com.aureon.auth.dto;
+package com.aureon.auth.dto.response;
 
 import java.time.Instant;
 

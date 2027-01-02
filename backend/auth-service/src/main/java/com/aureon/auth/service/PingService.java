@@ -1,6 +1,6 @@
 package com.aureon.auth.service;
 
-import com.aureon.auth.dto.PingResponse;
+import com.aureon.auth.dto.response.PingResponse;
 import org.springframework.stereotype.Service;
 
 import java.time.Clock;

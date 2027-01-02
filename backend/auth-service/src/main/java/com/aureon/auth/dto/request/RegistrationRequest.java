@@ -1,4 +1,4 @@
-package com.aureon.auth.dto;
+package com.aureon.auth.dto.request;
 
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;

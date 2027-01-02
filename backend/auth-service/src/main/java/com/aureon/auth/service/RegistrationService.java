@@ -1,7 +1,7 @@
 package com.aureon.auth.service;
 
-import com.aureon.auth.dto.RegistrationRequest;
-import com.aureon.auth.dto.RegistrationResponse;
+import com.aureon.auth.dto.request.RegistrationRequest;
+import com.aureon.auth.dto.response.RegistrationResponse;
 import org.springframework.stereotype.Service;
 
 import java.util.Locale;

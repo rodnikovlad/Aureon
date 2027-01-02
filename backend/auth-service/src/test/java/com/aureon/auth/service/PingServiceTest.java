@@ -1,6 +1,6 @@
 package com.aureon.auth.service;
 
-import com.aureon.auth.dto.PingResponse;
+import com.aureon.auth.dto.response.PingResponse;
 import org.junit.jupiter.api.Test;
 
 import java.time.Clock;
